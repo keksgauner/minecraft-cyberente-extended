@@ -2,7 +2,7 @@ name: CyberEnte-Extended
 version: '${version}'
 
 main: de.datenente.cyberente.extended.CyberEnteExtended
-api-version: '1.21'
+api-version: '26.2'
 folia-supported: true
 
 website: https://www.e-duck.de
