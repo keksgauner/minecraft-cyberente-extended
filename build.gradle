@@ -25,7 +25,7 @@ repositories {
 }
 
 dependencies {
-    // API
+    // Minecraft API
     //compileOnly("io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT")
     compileOnly("dev.folia:folia-api:26.2.build.7-beta")
 
@@ -36,12 +36,14 @@ dependencies {
     // Hibernate
     implementation("org.hibernate.orm:hibernate-core:7.3.0.Final")
     implementation("org.mariadb.jdbc:mariadb-java-client:3.5.8")
-    implementation("io.hypersistence:hypersistence-utils-hibernate-63:3.15.2")
+    implementation("io.hypersistence:hypersistence-utils-hibernate-70:3.15.2")
     implementation("jakarta.persistence:jakarta.persistence-api:3.2.0")
 
+    // Java Libs
     implementation("net.objecthunter:exp4j:0.4.8")
 
-    implementation("de.tr7zw:item-nbt-api:2.16.0")
+    // Minecraft Libs
+    //implementation("de.tr7zw:item-nbt-api:2.16.0")
 }
 
 shadowJar {
@@ -51,6 +53,13 @@ shadowJar {
         project.configurations.runtimeClasspath,
         project.configurations.shadow
     ]
+    /* If there is a conflict
+     def targetPackage = "de.cyberente.libs"
+     relocate "org.hibernate", "${targetPackage}.hibernate"
+     relocate "jakarta.persistence", "${targetPackage}.persistence"
+     relocate "io.hypersistence", "${targetPackage}.hypersistence"
+     relocate "org.mariadb.jdbc", "${targetPackage}.mariadb"
+     */
 }
 
 tasks {
