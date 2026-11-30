@@ -5,6 +5,6 @@ main: de.datenente.cyberente.extended.CyberEnteExtended
 api-version: '26.2'
 folia-supported: true
 
-website: https://www.e-duck.de
+website: https://cyberduckspace.de
 description:  Ein maßgeschneidertes Minecraft Paper-Plugin für den privaten CyberEnte-Server. Der Bibliotheken für das Minecraft Paper-Plugin CyberEnte enthält, die für den Betrieb des Plugins erforderlich sind.
 authors: [CyberEnte, KeksGauner]
