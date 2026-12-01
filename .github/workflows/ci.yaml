@@ -3,8 +3,14 @@ name: CI Code Quality Check
 on:
   push:
     branches:
-      - main
+      - master
   pull_request:
+  workflow_dispatch:
+
+# A new push to the same pull request / branch cancels the run that is still going
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -32,7 +38,7 @@ jobs:
         run: chmod +x ./gradlew
 
       - name: Shadow Jar
-        run: ./gradlew shadowJar --refresh-dependencies
+        run: ./gradlew shadowJar
 
       - name: Spotless Check
         run: ./gradlew spotlessCheck
