@@ -60,4 +60,7 @@ cd minecraft-cyberente-extended
 - 🎨 Code formatieren:
   `./gradlew spotlessApply`
 
+- 🧪 Tests (JUnit 6 + Mockito, ohne laufenden Server):
+  `./gradlew test` – Berichte unter `build/reports/tests/test`
+
 ---

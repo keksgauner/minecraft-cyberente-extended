@@ -44,6 +44,16 @@ dependencies {
 
     // Minecraft Libs
     //implementation("de.tr7zw:item-nbt-api:2.16.0")
+
+    // Tests (JUnit 6 + Mockito, no running server)
+    testImplementation("dev.folia:folia-api:26.2.build.7-beta")
+    testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
+    testImplementation("org.mockito:mockito-core:5.25.0")
+    testRuntimeOnly("org.junit.platform:junit-platform-launcher:6.1.3")
+}
+
+test {
+    useJUnitPlatform()
 }
 
 shadowJar {
@@ -130,7 +140,7 @@ spotless {
             exclude("**/build/**", "**/build-*/**")
         }
         greclipse()
-        indentWithSpaces(4)
+        leadingTabsToSpaces(4)
         trimTrailingWhitespace()
         endWithNewline()
     }
@@ -140,7 +150,7 @@ spotless {
             exclude("**/build/**", "**/build-*/**", "**/*.gradle")
         }
         trimTrailingWhitespace()
-        indentWithSpaces(2)
+        leadingTabsToSpaces(2)
         endWithNewline()
     }
     java {
