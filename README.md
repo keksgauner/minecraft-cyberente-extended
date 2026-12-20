@@ -1,9 +1,9 @@
 # 🦆 CyberEnte Extended
 
 [![Build](https://img.shields.io/github/actions/workflow/status/keksgauner/minecraft-cyberente-extended/ci.yaml?branch=master&label=Build&style=for-the-badge)](https://github.com/keksgauner/minecraft-cyberente-extended/actions)
-[![Release](https://img.shields.io/github/v/release/keksgauner/minecraft-cyberente-extended?label=Release&style=for-the-badge)](https://github.com/keksgauner/minecraft-cyberente/releases)
+[![Release](https://img.shields.io/github/v/release/keksgauner/minecraft-cyberente-extended?label=Release&style=for-the-badge)](https://github.com/keksgauner/minecraft-cyberente-extended/releases)
 [![Java](https://img.shields.io/badge/Java-25+-orange?style=for-the-badge&logo=openjdk)](https://jdk.java.net/25/)
-[![License](https://img.shields.io/github/license/keksgauner/minecraft-cyberente-extended?style=for-the-badge)](https://github.com/keksgauner/minecraft-cyberente-extended/blob/main/LICENSE)
+[![License](https://img.shields.io/github/license/keksgauner/minecraft-cyberente-extended?style=for-the-badge)](https://github.com/keksgauner/minecraft-cyberente-extended/blob/master/LICENSE)
 
 > 🛠️ Ein maßgeschneidertes **Minecraft Paper-Plugin** für den privaten CyberEnte-Server. Der Bibliotheken für das **Minecraft Paper-Plugin [CyberEnte](https://github.com/keksgauner/minecraft-cyberente)** enthält, die für den Betrieb des Plugins erforderlich sind.
 
@@ -20,7 +20,7 @@
 
 1. Lade die neueste Version von der [**Releases-Seite**](https://github.com/keksgauner/minecraft-cyberente-extended/releases) herunter.
 2. Kopiere die `CyberEnte-Extended-paper.jar` in den `plugins`-Ordner deines Paper-Servers.
-4. Starte den Server neu.
+3. Starte den Server neu.
 
 ---
 
@@ -28,6 +28,7 @@
 
 This plugin uses the following libraries:
 - [Hibernate](https://hibernate.org/) - For database access
+- [HikariCP](https://github.com/brettwooldridge/HikariCP) - Connection pool for Hibernate
 - [exp4j](https://www.objecthunter.net/exp4j/) - For evaluating mathematical expressions
 
 ---
